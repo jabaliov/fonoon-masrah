@@ -25,7 +25,7 @@
 <p align="center" dir="rtl">كل بيت فيه واحد يكمل الجملة قبل عادل إمام. أرسل له الرابط، واسأله: وش نشغّل الليلة؟<br><br>
 <b><a href="https://wa.me/?text=%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%BA%D8%A8%D9%8A%D9%86%D8%8C%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D9%84%20%D9%83%D8%A8%D8%B1%D8%AA%D8%8C%20%D9%88%D9%83%D8%A7%D8%B3%D9%83%20%D9%8A%D8%A7%20%D9%88%D8%B7%D9%86%D8%8C%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D9%88%D9%85%D8%AC%D8%A7%D9%86%D9%8B%D8%A7%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A7%D9%86%20%D9%88%D8%A7%D8%AD%D8%AF.%0A%D8%A7%D9%83%D8%AA%D8%A8%20%D8%A7%D8%B3%D9%85%20%D9%85%D9%85%D8%AB%D9%84%D9%83%D8%8C%20%D9%88%D8%AA%D8%B7%D9%84%D8%B9%20%D9%84%D9%83%20%D9%85%D8%B3%D8%B1%D8%AD%D9%8A%D8%A7%D8%AA%D9%87.%0A%D9%88%D8%B4%20%D8%A3%D9%88%D9%84%20%D9%85%D8%B3%D8%B1%D8%AD%D9%8A%D8%A9%20%D8%A8%D8%AA%D8%B4%D8%BA%D9%84%D9%88%D9%86%D9%87%D8%A7%D8%9F%0Ahttps%3A%2F%2Fjabaliov.github.io%2Ffonoon%2Fmasrah%2F">أرسلها في واتساب</a></b><br><br></p>
 
-<p align="center" dir="rtl">من نفس العائلة: <b><a href="https://github.com/jabaliov/fonoon">فنون كرتون</a></b> و<b><a href="https://github.com/jabaliov/fonoon-cinema">فنون السينما</a></b> و<b><a href="https://github.com/jabaliov/fonoon-tv">فنون التلفزيون</a></b>.<br><br>عجبك المشروع؟ اضغط ⭐ فوق، عشان يوصل لغيرك.<br><br></p>
+<p align="center" dir="rtl">من نفس العائلة: <b><a href="https://github.com/jabaliov/fonoon">فنون كرتون</a></b> و<b><a href="https://github.com/jabaliov/fonoon-cinema">فنون السينما</a></b> و<b><a href="https://github.com/jabaliov/fonoon-tv">فنون التلفزيون</a></b> و<b><a href="https://github.com/jabaliov/fonoon-contests">فنون المسابقات</a></b>.<br><br>عجبك المشروع؟ اضغط ⭐ فوق، عشان يوصل لغيرك.<br><br></p>
 
 <div dir="rtl">
 
